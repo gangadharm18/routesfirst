@@ -25,3 +25,22 @@ app.post('/users',(req,res)=>{
   
     res.json({ message: "A new user has been added" });
 })
+app.get('/categories',(req,res)=>{
+    
+    res.json({ message: "Here is list of all categories" });
+})
+app.post('/categories',(req,res)=>{
+  
+    res.json({ message: "A new catogory has been created" });
+})
+app.get('/products',(req,res)=>{
+    
+    res.json({ message: "Here is list of all products" });
+})
+app.post('/products',(req,res)=>{
+  
+    res.json({ message: "A new product has been added" });
+})
+app.use((req,res)=>{
+    res.status(404).send("<h1>404 - Page Not Found</h1>")
+})
